@@ -171,3 +171,9 @@ As a 2nd-year CS student, highlighting this project on your resume can showcase 
 - **Data Structures**: Prefix Trees (Tries), Suffix Trees, Graphs, Priority Queues (Min-heaps)
 - **Algorithms**: BFS, Bidirectional BFS, A* Search, Levenshtein Distance (Dynamic Programming), Backtracking DFS
 - **Software Engineering**: Object-Oriented Programming (OOP), Custom Unit Testing, File I/O, RAII Profiling, CMake build pipelines, Logger systems
+
+---
+
+## Special Thanks
+
+Special thanks to **Vanshaj Rathi** for his guidance, support, and invaluable help in shaping the algorithms, architecture, and overall success of this project!
