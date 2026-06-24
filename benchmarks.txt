@@ -1,0 +1,43 @@
+
+--- REPORT GENERATED ---
+====================================================================
+                    WORD LADDER ALGORITHM COMPARISON                
+            Start: cold -> Target: warm
+====================================================================
+| Algorithm         | Path Length | Explored Nodes | Execution Time |
+|-------------------|-------------|----------------|----------------|
+| Standard BFS      |     No Path |             71 |     1.0170 ms |
+| Bidirectional BFS |     No Path |              3 |     0.9970 ms |
+| A* Search         |     No Path |             71 |     0.0000 ms |
+====================================================================
+No transformation path could be found in the current dictionary.
+
+
+--- REPORT GENERATED ---
+====================================================================
+                    WORD LADDER ALGORITHM COMPARISON                
+            Start: arise -> Target: inart
+====================================================================
+| Algorithm         | Path Length | Explored Nodes | Execution Time |
+|-------------------|-------------|----------------|----------------|
+| Standard BFS      |     No Path |              1 |    19.0970 ms |
+| Bidirectional BFS |     No Path |              1 |     0.0000 ms |
+| A* Search         |     No Path |              1 |     0.0000 ms |
+====================================================================
+No transformation path could be found in the current dictionary.
+
+
+--- REPORT GENERATED ---
+====================================================================
+                    WORD LADDER ALGORITHM COMPARISON                
+            Start: air -> Target: art
+====================================================================
+| Algorithm         | Path Length | Explored Nodes | Execution Time |
+|-------------------|-------------|----------------|----------------|
+| Standard BFS      |           4 |             13 |    18.9190 ms |
+| Bidirectional BFS |           4 |              5 |     0.0000 ms |
+| A* Search         |           4 |              5 |     0.0000 ms |
+====================================================================
+Path Found (Bi-BFS):
+  air -> aim -> arm -> art
+
